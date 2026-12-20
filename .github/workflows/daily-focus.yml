@@ -52,7 +52,7 @@ jobs:
       # 不送出 treg（LinkedIn / Amazon）資料
       TREG_DISCLOSURE: "declined"
       EXCLUDE_SOURCES: "linkedin,amazon"
-      LAST30DAYS_MEMORY_DIR: "${{ runner.temp }}/last30days-memory"
+      LAST30DAYS_MEMORY_DIR: "/tmp/last30days-memory"
     steps:
       - name: Checkout this repo
         uses: actions/checkout@v4
